@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-11-15T03:30:21.302264+00:00",
+  "timestamp": "2026-12-08T08:51:20.325475+00:00",
   "repo": "ietf-rats-wg/draft-ietf-rats-coserv",
   "labels": [
     {
@@ -6783,6 +6783,59 @@
           "createdAt": "2026-11-14T07:59:36Z",
           "updatedAt": "2026-11-14T07:59:36Z",
           "comments": []
+        }
+      ]
+    },
+    {
+      "number": 132,
+      "id": "PR_kwDOOAZd1M8AAAABVD9Vcw",
+      "title": "chore: Add release action for CDDL files",
+      "url": "https://github.com/ietf-rats-wg/draft-ietf-rats-coserv/pull/132",
+      "state": "OPEN",
+      "author": "paulhowardarm",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "Signed-off-by: Paul Howard <paul.howard@arm.com>",
+      "createdAt": "2026-12-08T08:07:54Z",
+      "updatedAt": "2026-12-08T08:40:05Z",
+      "baseRepository": "ietf-rats-wg/draft-ietf-rats-coserv",
+      "baseRefName": "main",
+      "baseRefOid": "889be39106bd6ca3abb641d7db5a579d10b1f1ab",
+      "headRepository": "ietf-rats-wg/draft-ietf-rats-coserv",
+      "headRefName": "release-cddl",
+      "headRefOid": "eaceeec1fccbcf0c550cb34082b159f2baf33c3d",
+      "closedAt": null,
+      "mergedAt": null,
+      "mergedBy": null,
+      "mergeCommit": null,
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOOAZd1M8AAAABc78kHw",
+          "commit": {
+            "abbreviatedOid": "eaceeec"
+          },
+          "author": "thomas-fossati",
+          "authorAssociation": "COLLABORATOR",
+          "state": "COMMENTED",
+          "body": "That's a good idea!\n\nI have left a couple of small comments inline.",
+          "createdAt": "2026-12-08T08:38:45Z",
+          "updatedAt": "2026-12-08T08:40:05Z",
+          "comments": [
+            {
+              "originalPosition": 42,
+              "body": "The build system creates (or imports) quite a few \"autogen\" files, including CMW, CoRIM and CoMID.\n\nI think we should be a bit more selective in what we republish here.\n\nSurely we want these two:\n```\ncddl/coserv-autogen.cddl\ncddl/signed-coserv-autogen.cddl\n```\nAnd likely this one:\n```\ncddl/discovery-autogen.cddl\n```\nAnd maybe also:\n```\ncddl/jwk-autogen.cddl\n```",
+              "createdAt": "2026-12-08T08:38:46Z",
+              "updatedAt": "2026-12-08T08:40:05Z"
+            },
+            {
+              "originalPosition": 38,
+              "body": "This should match the list that we actually publish.",
+              "createdAt": "2026-12-08T08:39:07Z",
+              "updatedAt": "2026-12-08T08:40:05Z"
+            }
+          ]
         }
       ]
     }
