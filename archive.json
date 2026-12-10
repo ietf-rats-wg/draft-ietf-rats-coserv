@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-08T08:51:20.325475+00:00",
+  "timestamp": "2026-12-10T11:49:35.618972+00:00",
   "repo": "ietf-rats-wg/draft-ietf-rats-coserv",
   "labels": [
     {
@@ -6791,24 +6791,26 @@
       "id": "PR_kwDOOAZd1M8AAAABVD9Vcw",
       "title": "chore: Add release action for CDDL files",
       "url": "https://github.com/ietf-rats-wg/draft-ietf-rats-coserv/pull/132",
-      "state": "OPEN",
+      "state": "MERGED",
       "author": "paulhowardarm",
       "authorAssociation": "COLLABORATOR",
       "assignees": [],
       "labels": [],
       "body": "Signed-off-by: Paul Howard <paul.howard@arm.com>",
       "createdAt": "2026-12-08T08:07:54Z",
-      "updatedAt": "2026-12-08T08:40:05Z",
+      "updatedAt": "2026-12-08T17:22:24Z",
       "baseRepository": "ietf-rats-wg/draft-ietf-rats-coserv",
       "baseRefName": "main",
       "baseRefOid": "889be39106bd6ca3abb641d7db5a579d10b1f1ab",
       "headRepository": "ietf-rats-wg/draft-ietf-rats-coserv",
       "headRefName": "release-cddl",
-      "headRefOid": "eaceeec1fccbcf0c550cb34082b159f2baf33c3d",
-      "closedAt": null,
-      "mergedAt": null,
-      "mergedBy": null,
-      "mergeCommit": null,
+      "headRefOid": "553a29d387441494ef0b0028e5dddeb23978b3f9",
+      "closedAt": "2026-12-08T17:22:24Z",
+      "mergedAt": "2026-12-08T17:22:23Z",
+      "mergedBy": "thomas-fossati",
+      "mergeCommit": {
+        "oid": "d8e74a2ef81d939cdf223b7477356fc44e7bac36"
+      },
       "comments": [],
       "reviews": [
         {
@@ -6836,6 +6838,61 @@
               "updatedAt": "2026-12-08T08:40:05Z"
             }
           ]
+        },
+        {
+          "id": "PRR_kwDOOAZd1M8AAAABdEdWWQ",
+          "commit": {
+            "abbreviatedOid": "553a29d"
+          },
+          "author": "thomas-fossati",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "\ud83d\udea2 it!",
+          "createdAt": "2026-12-08T17:22:14Z",
+          "updatedAt": "2026-12-08T17:22:14Z",
+          "comments": []
+        }
+      ]
+    },
+    {
+      "number": 133,
+      "id": "PR_kwDOOAZd1M8AAAABVYFzjg",
+      "title": "add write permissions to the CDDL release workflow",
+      "url": "https://github.com/ietf-rats-wg/draft-ietf-rats-coserv/pull/133",
+      "state": "MERGED",
+      "author": "thomas-fossati",
+      "authorAssociation": "COLLABORATOR",
+      "assignees": [],
+      "labels": [],
+      "body": "",
+      "createdAt": "2026-12-09T08:26:00Z",
+      "updatedAt": "2026-12-09T08:30:31Z",
+      "baseRepository": "ietf-rats-wg/draft-ietf-rats-coserv",
+      "baseRefName": "main",
+      "baseRefOid": "d8e74a2ef81d939cdf223b7477356fc44e7bac36",
+      "headRepository": "ietf-rats-wg/draft-ietf-rats-coserv",
+      "headRefName": "fix-release-cddl-permissions",
+      "headRefOid": "5aaf6133fa282070437625a2c75c1422028f886d",
+      "closedAt": "2026-12-09T08:30:31Z",
+      "mergedAt": "2026-12-09T08:30:31Z",
+      "mergedBy": "paulhowardarm",
+      "mergeCommit": {
+        "oid": "3291b9f0dc192cfb0a03f4a6bdd133a474844bec"
+      },
+      "comments": [],
+      "reviews": [
+        {
+          "id": "PRR_kwDOOAZd1M8AAAABdOw6pw",
+          "commit": {
+            "abbreviatedOid": "5aaf613"
+          },
+          "author": "paulhowardarm",
+          "authorAssociation": "COLLABORATOR",
+          "state": "APPROVED",
+          "body": "Looks good. Thank you!",
+          "createdAt": "2026-12-09T08:28:33Z",
+          "updatedAt": "2026-12-09T08:28:33Z",
+          "comments": []
         }
       ]
     }
